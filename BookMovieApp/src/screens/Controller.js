@@ -11,15 +11,15 @@ const Controller = () => {
   return (
     <Router>
       <div className="main-container">
-        <Route
+         <Route
           exact
           path="/"
           render={(props) => <Home {...props} baseUrl={baseUrl} />}
-        />
-        <Route
+        /> 
+        {/* <Route
           path="/movie/:id"
           render={(props) => <Details {...props} baseUrl={baseUrl} />}
-        />
+        /> */}
         <Route
           path="/bookshow/:id"
           render={(props) => <BookShow {...props} baseUrl={baseUrl} />}
