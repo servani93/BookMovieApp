@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import React, { Component, useState, useEffect } from "react";
 import Header from "../../common/header/Header";
 import "./Home.css";
 // import { Card } from '@material-ui/core';
@@ -97,7 +97,7 @@ class Home extends Component {
                         {Movies.map(tile => {
                             return <Link to="/movie/:id">
                                 <GridListTile cell-height={250} key={tile.id} >
-                                    <img src={tile.poster_url} alt={tile.title} className = "ImageSettings" />
+                                    <img src={tile.poster_url} alt={tile.title} className="ImageSettings" />
                                     <GridListTileBar
                                         title={tile.title}
                                         className="titleBar"
@@ -108,6 +108,7 @@ class Home extends Component {
                         })}
                     </GridList>
                 </div>
+
             </div>
 
         );
